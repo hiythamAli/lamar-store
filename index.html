@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lamar | ابتكر أسلوبك التقني</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/script.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  </head>
+
+
+<!-- Order Modal (ضعه قبل </body>) -->
+<div id="orderModal" class="modal" aria-hidden="true">
+  <div class="modal-backdrop"></div>
+  <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" aria-label="Close">&times;</button>
+
+    <div class="modal-grid">
+      <div class="modal-image">
+        <img id="modalImage" src="assets/images/laptops" alt="product image">
+      </div>
+
+      <div class="modal-content">
+        <h3 id="modalTitle">Product name</h3>
+        <p id="modalSpecs" class="specs">Product specs</p>
+        <p id="modalPrice" class="price">$0</p>
+
+        <form id="orderForm">
+          <!-- hidden product fields -->
+          <input type="hidden" name="product_title" id="inputProductTitle">
+          <input type="hidden" name="product_price" id="inputProductPrice">
+          <input type="hidden" name="product_specs" id="inputProductSpecs">
+
+          <label>الاسم الكامل
+            <input type="text" name="name" id="orderName" required>
+          </label>
+
+          <label>رقم الهاتف
+            <input type="tel" name="phone" id="orderPhone" required>
+          </label>
+
+          <label>البريد الإلكتروني
+            <input type="email" name="email" id="orderEmail">
+          </label>
+
+          <label>العنوان
+            <input type="text" name="address" id="orderAddress">
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn-submit">إرسال الطلب</button>
+            <button type="button" class="btn-cancel modal-close"></button>
+          </div>
+
+          <p id="orderMessage" class="order-message" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <body>
+    <!-- ===================== الهيدر ===================== -->
+    <header class="main-header">
+      <div class="logo">
+        <img src="assets/images/logo.png" alt="Lamar Logo" />
+        <h1>Lamar</h1>
+      </div>
+      <nav class="navbar">
+        <a href="#laptops">لابتوبات</a>
+        <a href="#phones">جوالات</a>
+        <a href="#accessories">إكسسوارات</a>
+        <a href="#playstation">الحقائب</a>
+    <a href="https://wa.me/972592375722" target="_blank" rel="noopener noreferrer">تواصل معنا</a>
+</nav>
+    </header>
+
+    <!-- ===================== البانر ===================== -->
+    <section class="hero">
+        <div class="hero-content">
+          <div class="hero-text">
+            <h2>ابتكر أسلوبك التقني مع <span>Lamar</span></h2>
+            <p>وجهتك الأولى للأجهزة الأصلية بأفضل الأسعار.</p>
+            <a href="#laptops" class="btn">تصفح المتجر</a>
+          </div>
+          <div class="hero-logo">
+            <img src="assets/images/logo.png" alt="Lamar Logo" />
+          </div>
+        </div>
+      </section>
+      
+
+    <!-- ===================== قسم اللابتوبات ===================== -->
+
+
+    
+
+    <section id="laptops" class="products-section">
+      <h2 class="section-title">لابتوبات وكمبيوترات</h2>
+      
+        <a href="pages/laptops.html" class="btn-view">عرض المزيد</a>
+    
+      <div class="products-grid">
+        <div class="product-card">
+          <img src="assets/images/laptops/1.jpg" alt="MacBook Pro" />
+          <h3>MacBook Pro M3 2024</h3>
+          <p>16GB RAM | 512GB SSD</p>
+          <span class="price">$1999</span>
+
+          <button class="buy-btn"
+          data-title="MacBook Pro M3 2024"
+          data-specs="16GB RAM | 512GB SSD"
+          data-price="$1999"
+          data-img="assets/images/laptops/1.jpg"
+        >شراء الآن</button>
+        
+        </div>
+
+        <div class="product-card">
+          <img src="assets/images/laptops/2.jpg" alt="Dell XPS" />
+          <h3>Dell XPS 15</h3>
+          <p>Intel i7 | 16GB | 1TB SSD</p>
+          <span class="price">$1499</span>
+<button class="buy-btn"
+  data-title="Dell XPS 15"
+  data-specs="Intel i7 | 16GB | 1TB SSD"
+  data-price="$1499"
+  data-img="assets/images/laptops/2.jpg"
+>شراء الآن</button>
+
+        </div>
+
+        <div class="product-card">
+            <img src="assets/images/laptops/3.jpg" alt="Dell XPS" />
+            <h3>Dell XPS 15</h3>
+            <p>Intel i7 | 16GB | 1TB SSD</p>
+            <span class="price">$1499</span>
+            <button class="buy-btn"
+            data-title="Dell XPS 15"
+            data-specs="Intel i7 | 16GB | 1TB SSD"
+            data-price="$1499"
+            data-img="assets/images/laptops/3.jpg"
+          >شراء الآن</button>
+          
+          </div>
+
+        <div class="product-card">
+          <img src="assets/images/laptops/4.jpg" alt="HP Omen" />
+          <h3>HP Omen 16</h3>
+          <p>RTX 4070 | 32GB RAM</p>
+          <span class="price">$1899</span>
+          <button class="buy-btn"
+          data-title="MacBook Pro M3 2024"
+          data-specs="16GB RAM | 512GB SSD"
+          data-price="$1899"
+          data-img="assets/images/laptops/4.jpg"
+        >شراء الآن</button>
+        
+        </div>
+
+        <div class="product-card">
+          <img src="assets/images/laptops/5.jpg" alt="Lenovo Legion" />
+          <h3>Lenovo Legion 5</h3>
+          <p>Ryzen 7 | RTX 3060</p>
+          <span class="price">$1399</span>
+          <button class="buy-btn"
+          data-title="MacBook Pro M3 2024"
+          data-specs="16GB RAM | 512GB SSD"
+          data-price="$3060"
+          data-img="assets/images/laptops/5.jpg"
+        >شراء الآن</button>
+        
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== قسم الهواتف ===================== -->
+    <section id="phones" class="products-section">
+      <h2 class="section-title">الهواتف الذكية</h2>
+      <a href="pages/phones.html" class="btn-view">عرض المزيد</a>
+
+      <div class="products-grid">
+        
+        <div class="product-card">
+          <img src="assets/images/phones/1.png" alt="iPhone 15" />
+          <h3>iPhone 15 Pro</h3>
+          <p>256GB | 6.1” OLED</p>
+          <span class="price">$1199</span>
+          <button class="buy-btn"
+          data-title="MacBook Pro M3 2024"
+          data-specs="16GB RAM | 512GB SSD"
+          data-price="$1199"
+          data-img="assets/images/phones/1.jpg"
+        >شراء الآن</button>
+        
+        </div>
+
+        <div class="product-card">
+          <img src="assets/images/phones/2.png" alt="Galaxy S24" />
+          <h3>Galaxy S24 Ultra</h3>
+          <p>12GB RAM | 256GB</p>
+          <span class="price">$1099</span>
+          <button class="buy-btn"
+          data-title="MacBook Pro M3 2024"
+          data-specs="16GB RAM | 512GB SSD"
+          data-price="$1099"
+          data-img="assets/images/phones/2.jpg"
+        >شراء الآن</button>
+        
+        </div>
+
+
+        <div class="product-card">
+            <img src="assets/images/phones/3.jpg" alt="Galaxy S24" />
+            <h3>Galaxy S24 Ultra</h3>
+            <p>12GB RAM | 256GB</p>
+            <span class="price">$1099</span>
+            <button class="buy-btn"
+            data-title="MacBook Pro M3 2024"
+            data-specs="16GB RAM | 512GB SSD"
+            data-price="$1099"
+            data-img="assets/images/phones/3.jpg"
+          >شراء الآن</button>
+          
+          </div>
+
+
+        <div class="product-card">
+          <img src="assets/images/phones/4.jpg" alt="Xiaomi 15" />
+          <h3>Xiaomi 15 Pro</h3>
+          <p>Snapdragon 8 Gen 3</p>
+          <span class="price">$899</span>
+          <button class="buy-btn"
+          data-title="MacBook Pro M3 2024"
+          data-specs="16GB RAM | 512GB SSD"
+          data-price="$899"
+          data-img="assets/images/phones/4.jpg"
+        >شراء الآن</button>
+        
+        </div>
+
+        <div class="product-card">
+          <img src="assets/images/accessarys/22.jpg" alt="OnePlus 12" />
+          <h3>OnePlus 12</h3>
+          <p>16GB RAM | 512GB</p>
+          <span class="price">$799</span>
+          <button class="buy-btn"
+          data-title="MacBook Pro M3 2024"
+          data-specs="16GB RAM | 512GB SSD"
+          data-price="$799"
+          data-img="assets/images/phones/5.jpg"
+        >شراء الآن</button>
+        
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== قسم الإكسسوارات ===================== -->
+    <section id="accessories" class="products-section">
+      <h2 class="section-title">إكسسوارات Lamar</h2>
+      <a href="pages/accessories.html" class="btn-view">عرض المزيد</a>
+
+      <div class="products-grid">
+        <div class="product-card">
+          <img src="assets/images/accessarys/1.png" alt="Headphones" />
+          <h3>Lamar Headset Pro</h3>
+          <p>Bluetooth 5.3 | Mic</p>
+          <span class="price">$199</span>
+          <button class="buy-btn"
+          data-title="MacBook Pro M3 2024"
+          data-specs="16GB RAM | 512GB SSD"
+          data-price="$199"
+          data-img="assets/images/accessarys/1.png"
+        >شراء الآن</button>
+        
+        </div>
+
+        <div class="product-card">
+          <img src="assets/images/accessarys/2.png" alt="Mouse" />
+          <h3>Gaming Mouse RGB</h3>
+          <p>Adjustable DPI | RGB</p>
+          <span class="price">$79</span>
+          <button class="buy-btn"
+          data-title="MacBook Pro M3 2024"
+          data-specs="16GB RAM | 512GB SSD"
+          data-price="$79"
+          data-img="assets/images/accessarys/2.png"
+        >شراء الآن</button>
+        
+        </div>
+
+
+        <div class="product-card">
+            <img src="assets/images/accessarys/3.png" alt="Mouse" />
+            <h3>Gaming Mouse RGB</h3>
+            <p>Adjustable DPI | RGB</p>
+            <span class="price">$79</span>
+            <button class="buy-btn"
+            data-title="MacBook Pro M3 2024"
+            data-specs="16GB RAM | 512GB SSD"
+            data-price="$79"
+            data-img="assets/images/accessarys/3.png"
+          >شراء الآن</button>
+          
+          </div>
+
+
+
+        <div class="product-card">
+          <img src="assets/images/accessarys/4.png" alt="Keyboard" />
+          <h3>Mechanical Keyboard</h3>
+          <p>Blue Switch | RGB</p>
+          <span class="price">$129</span>
+          <button class="buy-btn"
+          data-title="MacBook Pro M3 2024"
+          data-specs="16GB RAM | 512GB SSD"
+          data-price="$129"
+          data-img="assets/images/accessarys/4.png"
+        >شراء الآن</button>
+        
+        </div>
+
+        <div class="product-card">
+          <img src="assets/images/accessarys/5.png" alt="Stand" />
+          <h3>Laptop Stand</h3>
+          <p>Aluminum | Adjustable</p>
+          <span class="price">$59</span>
+          <button class="buy-btn"
+          data-title="MacBook Pro M3 2024"
+          data-specs="16GB RAM | 512GB SSD"
+          data-price="$59"
+          data-img="assets/images/accessarys/5.png"
+        >شراء الآن</button>
+        
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== قسم الحقائب ===================== -->
+    <section id="playstation" class="products-section">
+      <h2 class="section-title">الحقائب</h2>
+      <a href="pages/playstation.html" class="btn-view">عرض المزيد</a>
+
+      <div class="products-grid">
+        <div class="product-card">
+          <img src="assets/images/bags/1.jpg" alt="PS5" />
+          <h3>PlayStation 5</h3>
+          <p>1TB | DualSense</p>
+          <span class="price">$59</span>
+          <button class="buy-btn"
+          data-title="MacBook Pro M3 2024"
+          data-specs="16GB RAM | 512GB SSD"
+          data-price="$59"
+          data-img="assets/images/bags/1.jpg"
+        >شراء الآن</button>
+        
+        </div>
+
+        <div class="product-card">
+          <img src="assets/images/bags/2.jpg" alt="PS5 Bundle" />
+          <h3>PS5 Bundle</h3>
+          <p>2 Controllers | 3 Games</p>
+          <span class="price">$799</span>
+          <button class="buy-btn"
+          data-title="MacBook Pro M3 2024"
+          data-specs="16GB RAM | 512GB SSD"
+          data-price="$799"
+          data-img="assets/images/bags/2.jpg"
+        >شراء الآن</button>
+        
+        </div>
+
+
+
+        <div class="product-card">
+            <img src="assets/images/bags/3.jpg" alt="PS5 Bundle" />
+            <h3>PS5 Bundle</h3>
+            <p>2 Controllers | 3 Games</p>
+            <span class="price">$799</span>
+            <button class="buy-btn"
+            data-title="MacBook Pro M3 2024"
+            data-specs="16GB RAM | 512GB SSD"
+            data-price="$799"
+            data-img="assets/images/bags/3.jpg"
+          >شراء الآن</button>
+          
+          </div>
+
+
+
+        <div class="product-card">
+          <img src="assets/images/bags/4.jpg" alt="PS VR2" />
+          <h3>PlayStation VR2</h3>
+          <p>4K Immersive</p>
+          <span class="price">$549</span>
+          <button class="buy-btn"
+          data-title="MacBook Pro M3 2024"
+          data-specs="16GB RAM | 512GB SSD"
+          data-price="$549"
+          data-img="assets/images/bags/4.jpg"
+        >شراء الآن</button>
+        
+        </div>
+
+        <div class="product-card">
+          <img src="assets/images/bags/5.jpg" alt="PS4 Slim" />
+          <h3>PS4 Slim 1TB</h3>
+          <p>Classic Edition</p>
+          <span class="price">$399</span>
+<button class="buy-btn"
+  data-title="MacBook Pro M3 2024"
+  data-specs="16GB RAM | 512GB SSD"
+  data-price="$1999"
+  data-img="assets/images/bags/5.jpg"
+>شراء الآن</button>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== الفوتر ===================== -->
+    <footer id="contact">
+      <div class="socials">
+        <a href="https://www.facebook.com/LamarPS/photos?locale=ar_AR" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://wa.me/972592375722" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-x-twitter"></i></a>
+      </div>
+      <p>© 2025 Lamar Store. All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>
